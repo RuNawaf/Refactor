@@ -1,0 +1,39 @@
+ body{
+     font-family: 'Poppins', sans-serif;
+     background-color: rgb(18, 4, 37);
+     height: 100vh;
+     margin: 0;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;}
+        #win{color: rgb(15, 105, 53);}
+        #lose{color:rgb(128, 1, 1);} 
+        #tie{color:rgb(223, 232, 126);}
+        h1{color:white;}
+        h2{color:white;}
+        h3{color:white;}
+        .R {
+        font-size: 25px;
+        color: black;
+        background-color: rgb(90, 200, 150);
+        transition: 0.3s;}
+        .R:hover {
+        background-color: rgb(90, 199, 152);
+        box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);}
+            h4{
+            color: white;
+            animation: colorMove 2s infinite;}
+            @keyframes colorMove {
+            0%   { color: rgb(194, 2, 60); }
+            50%  { color: rgb(253, 229, 229); }
+            100% { color: rgb(194, 2, 60); }}
+            .winTheme {
+            color: lime;
+            text-shadow: 0 0 10px lime;}
+            .loseTheme {
+            color: red;
+            text-shadow: 0 0 10px red;}
+            .tieTheme {
+            color: rgb(223, 232, 126);
+            text-shadow: 0 0 10px yellow;}
